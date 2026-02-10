@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kicho - Terms of Service</title>
+    <meta name="description" content="Kicho Terms of Service - AI-powered smart bookkeeping application">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto+Slab:wght@100..900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&family=Noto+Sans+TC:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ============================================
+           Design System — Replicated from makeapp.work
+           ============================================ */
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --zinc-50: #fafafa;
+            --zinc-100: #f4f4f5;
+            --zinc-200: #e4e4e7;
+            --zinc-300: #d4d4d8;
+            --zinc-400: #a1a1aa;
+            --zinc-500: #71717a;
+            --zinc-600: #52525b;
+            --zinc-700: #3f3f46;
+            --zinc-800: #27272a;
+            --zinc-900: #18181b;
+            --emerald-500: #10b981;
+            --primary: #f59e0b;
+            --font-sans: 'Inter', 'Noto Sans SC', 'Noto Sans TC', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-serif-en: 'Roboto Slab', 'Inter', serif;
+        }
+
+        html {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            min-height: 100vh;
+            background-color: var(--zinc-50);
+            padding: 48px 16px;
+            line-height: 1.6;
+            color: var(--zinc-900);
+        }
+
+        ::selection {
+            background-color: rgba(245, 158, 11, 0.1);
+        }
+
+        /* Layout */
+        .page-wrapper {
+            max-width: 768px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        /* Language Selector — top right */
+        .lang-selector-wrapper {
+            position: absolute;
+            top: -16px;
+            right: 0;
+            transform: scale(0.9);
+            z-index: 10;
+        }
+
+        @media (min-width: 640px) {
+            .lang-selector-wrapper {
+                transform: scale(1);
+            }
+        }
+
+        .lang-select {
+            appearance: none;
+            -webkit-appearance: none;
+            background-color: #fff;
+            border: 1px solid var(--zinc-200);
+            border-radius: 12px;
+            padding: 8px 32px 8px 34px;
+            font-size: 13px;
+            font-family: var(--font-sans);
+            font-weight: 500;
+            color: var(--zinc-700);
+            cursor: pointer;
+            outline: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            background-image:
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z'/%3E%3Cpath d='M2 12h20'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 1 4 10 14.5 14.5 0 0 1-4 10 14.5 14.5 0 0 1-4-10A14.5 14.5 0 0 1 12 2Z'/%3E%3C/svg%3E"),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a1a1aa' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+            background-repeat: no-repeat, no-repeat;
+            background-position: left 12px center, right 12px center;
+            background-size: 14px, 12px;
+        }
+
+        .lang-select:hover {
+            border-color: var(--zinc-300);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+        }
+
+        .lang-select:focus {
+            border-color: var(--zinc-400);
+            box-shadow: 0 0 0 3px rgba(161, 161, 170, 0.15);
+        }
+
+        /* Header — Logo + App Name */
+        .header-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 48px;
+            animation: fadeSlideIn 0.5s ease-out both;
+        }
+
+        .logo-container {
+            width: 80px;
+            height: 80px;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--zinc-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            overflow: hidden;
+            padding: 2px;
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* SVG Logo placeholder */
+        .logo-svg {
+            width: 56px;
+            height: 56px;
+        }
+
+        .app-name {
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--zinc-900);
+            letter-spacing: -0.025em;
+        }
+
+        /* Main Card */
+        .content-card {
+            background: #fff;
+            border-radius: 2.5rem;
+            box-shadow: 0 20px 25px -5px rgba(228, 228, 231, 0.5), 0 8px 10px -6px rgba(228, 228, 231, 0.5);
+            border: 1px solid var(--zinc-100);
+            padding: 32px;
+        }
+
+        @media (min-width: 768px) {
+            .content-card {
+                padding: 64px;
+            }
+        }
+
+        /* Document Title Section */
+        .doc-title-section {
+            margin-bottom: 24px;
+            text-align: center;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--zinc-100);
+        }
+
+        @media (min-width: 768px) {
+            .doc-title-section {
+                margin-bottom: 48px;
+                padding-bottom: 48px;
+            }
+        }
+
+        .doc-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--zinc-900);
+            margin-bottom: 16px;
+            letter-spacing: -0.025em;
+            line-height: 1.3;
+        }
+
+        @media (min-width: 768px) {
+            .doc-title {
+                font-size: 24px;
+            }
+        }
+
+        .doc-status {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--emerald-500);
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        .status-text {
+            color: var(--zinc-500);
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        /* Content Sections */
+        .sections-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+        }
+
+        .section-block {
+            scroll-margin-top: 80px;
+        }
+
+        .section-block h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--zinc-900);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            line-height: 1.4;
+        }
+
+        @media (min-width: 768px) {
+            .section-block h2 {
+                font-size: 20px;
+            }
+        }
+
+        .section-block h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--zinc-800);
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+
+        @media (min-width: 768px) {
+            .section-block h3 {
+                font-size: 17px;
+            }
+        }
+
+        .section-block p {
+            color: var(--zinc-600);
+            line-height: 1.8;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        @media (min-width: 768px) {
+            .section-block p {
+                font-size: 15px;
+            }
+        }
+
+        .section-block ul,
+        .section-block ol {
+            color: var(--zinc-600);
+            line-height: 1.8;
+            font-size: 14px;
+            padding-left: 24px;
+            margin-bottom: 12px;
+        }
+
+        @media (min-width: 768px) {
+
+            .section-block ul,
+            .section-block ol {
+                font-size: 15px;
+            }
+        }
+
+        .section-block li {
+            margin-bottom: 6px;
+        }
+
+        .section-block strong {
+            font-weight: 600;
+            color: var(--zinc-700);
+        }
+
+        .section-block a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .section-block a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* English: use Roboto Slab */
+        #content-en {
+            font-family: var(--font-serif-en);
+        }
+
+        #content-en .doc-title,
+        #content-en h2,
+        #content-en h3 {
+            font-family: var(--font-serif-en);
+        }
+
+        /* Footer */
+        .footer-section {
+            margin-top: 64px;
+            text-align: center;
+        }
+
+        .footer-copyright {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: var(--zinc-400);
+            font-size: 12px;
+            margin-bottom: 16px;
+        }
+
+        /* Language content toggling */
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        /* Animations */
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-16px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        @keyframes cardFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-card {
+            animation: cardFadeIn 0.6s ease-out 0.15s both;
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            body {
+                padding: 24px 12px;
+            }
+
+            .content-card {
+                border-radius: 1.5rem;
+                padding: 24px;
+            }
+
+            .logo-container {
+                width: 64px;
+                height: 64px;
+                border-radius: 14px;
+            }
+
+            .app-name {
+                font-size: 20px;
+            }
+
+            .doc-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Language Selector -->
+        <div class="lang-selector-wrapper">
+            <select id="langSelect" class="lang-select">
+                <option value="zh-Hans">简体中文</option>
+                <option value="zh-Hant">繁體中文</option>
+                <option value="en">English</option>
+                <option value="ja">日本語</option>
+            </select>
+        </div>
+
+        <!-- Header: Logo + App Name -->
+        <div class="header-section">
+            <div class="logo-container">
+                <img src="icon.png" alt="Kicho Logo">
+            </div>
+            <span class="app-name">Kicho</span>
+        </div>
+
+        <!-- Main Content Card -->
+        <div class="content-card">
+            <!-- 简体中文内容 -->
+            <div id="content-zh-Hans" class="lang-content">
+                <div class="doc-title-section">
+                    <h1 class="doc-title">Kicho 服务条款</h1>
+                    <div class="doc-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">最后更新日期：2026 年 2 月 9 日</span>
+                    </div>
+                </div>
+                <div class="sections-wrapper">
+                    <div class="section-block">
+                        <h2>一、概述</h2>
+                        <p>欢迎使用 Kicho（以下简称「本应用」）。本应用由<strong>璇汪</strong>（以下简称「我们」）独立开发和运营，是一款基于 Ai
+                            技术的智能记账应用，旨在帮助用户便捷地记录和分析个人财务数据。</p>
+                        <p>请在使用本应用前仔细阅读本条款。当您注册账户或开始使用本应用时，即表示您已阅读并同意本条款的全部内容。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>二、服务说明</h2>
+                        <h3>2.1 核心功能</h3>
+                        <ul>
+                            <li>通过文字或语音输入，借助 Ai 智能解析生成账单记录</li>
+                            <li>账单分类管理、数据统计与分析</li>
+                            <li>数据导出（CSV / Excel）</li>
+                            <li>多设备数据同步</li>
+                        </ul>
+                        <h3>2.2 服务性质</h3>
+                        <p>本应用以<strong>「现状」（AS IS）</strong>提供服务。我们会尽合理努力保障服务的稳定性和可用性，但不对以下情况做出保证：</p>
+                        <ul>
+                            <li>服务不间断或无错误</li>
+                            <li>Ai 解析结果 100% 准确</li>
+                            <li>数据同步实时无延迟</li>
+                        </ul>
+                        <h3>2.3 版本区分</h3>
+                        <p>本应用存在<strong>国内版（CN）</strong>和<strong>国际版（Global）</strong>两个版本，分别使用不同的后端服务和 Ai
+                            能力提供商。两个版本功能一致，差异仅在于底层服务区域和供应商。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>三、账户</h2>
+                        <h3>3.1 注册</h3>
+                        <p>您需要提供有效的电子邮箱进行注册。我们将通过邮件发送验证码以确认您的身份。</p>
+                        <h3>3.2 账户安全</h3>
+                        <p>您有责任保管好自己的账户信息。因账户被他人使用而产生的后果，由您自行承担。</p>
+                        <h3>3.3 账户注销</h3>
+                        <p>如需注销账户并删除所有关联数据，请通过本条款末尾的联系方式与我们联系，我们将在合理时间内完成处理。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>四、用户行为规范</h2>
+                        <p>使用本应用时，您同意：</p>
+                        <ol>
+                            <li>不利用本应用从事任何违反法律法规的活动</li>
+                            <li>不通过任何手段对本应用进行逆向工程、反编译或破解</li>
+                            <li>不利用本应用干扰或破坏其他用户的正常使用</li>
+                            <li>不上传任何违法、有害或侵犯他人权益的内容</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>五、知识产权</h2>
+                        <p>本应用的所有内容（包括但不限于界面设计、代码、图标、文字）的知识产权归我们所有。未经书面许可，您不得复制、修改、分发或以其他方式使用这些内容。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>六、Ai 功能使用须知</h2>
+                        <p>本应用使用人工智能（Ai）技术辅助账单记录。请注意：</p>
+                        <ul>
+                            <li>Ai 解析结果<strong>仅供参考</strong>，请以实际支出为准</li>
+                            <li>Ai 仅接收您当次输入的文本或语音内容用于账单解析，不会接收您的邮箱、账户信息或历史交易数据</li>
+                            <li>语音录音仅在设备本地临时保存，处理完毕后不会在我们的服务器永久存储</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>七、免责声明</h2>
+                        <ol>
+                            <li>我们不对 Ai 解析的准确性承担责任，请您在确认前核实账单信息</li>
+                            <li>因不可抗力（包括但不限于网络故障、自然灾害、政策变更）导致的服务中断，我们不承担责任</li>
+                            <li>本应用为个人记账工具，<strong>不提供任何形式的财务建议或投资建议</strong></li>
+                            <li>您因违反本条款而造成的任何损失，由您自行承担</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>八、服务的变更与终止</h2>
+                        <h3>8.1 服务变更</h3>
+                        <p>我们保留在不事先通知的情况下，对本应用功能进行修改、升级或调整的权利。</p>
+                        <h3>8.2 服务终止</h3>
+                        <p>在以下情况下，我们可能终止向您提供服务：</p>
+                        <ul>
+                            <li>您违反了本条款中的任何规定</li>
+                            <li>我们决定停止运营本应用（我们将尽可能提前通知并提供数据导出的时间窗口）</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>九、条款变更</h2>
+                        <p>我们可能会不定期更新本条款。更新后的条款将在本页面公示。建议您定期查看，继续使用本应用即视为您同意更新后的条款。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十、适用法律与争议解决</h2>
+                        <p>本条款的解释与适用以<strong>中华人民共和国法律</strong>为准。因本条款引起的争议，双方应首先友好协商解决；协商不成的，任何一方均有权向我们所在地有管辖权的人民法院提起诉讼。
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十一、联系方式</h2>
+                        <p>如您对本条款有任何疑问，请通过以下方式联系我们：</p>
+                        <p>📧 <strong>Email:</strong> <a href="mailto:0xe8josmith@gmail.com">0xe8josmith@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十二、生效日期</h2>
+                        <p>本条款自 <strong>2026 年 2 月 9 日</strong>起生效。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 繁体中文内容 -->
+            <div id="content-zh-Hant" class="lang-content">
+                <div class="doc-title-section">
+                    <h1 class="doc-title">Kicho 服務條款</h1>
+                    <div class="doc-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">最後更新日期：2026 年 2 月 9 日</span>
+                    </div>
+                </div>
+                <div class="sections-wrapper">
+                    <div class="section-block">
+                        <h2>一、概述</h2>
+                        <p>歡迎使用 Kicho（以下簡稱「本應用」）。本應用由<strong>璇汪</strong>（以下簡稱「我們」）獨立開發和運營，是一款基於 Ai
+                            技術的智能記帳應用，旨在幫助用戶便捷地記錄和分析個人財務數據。</p>
+                        <p>請在使用本應用前仔細閱讀本條款。當您註冊帳戶或開始使用本應用時，即表示您已閱讀並同意本條款的全部內容。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>二、服務說明</h2>
+                        <h3>2.1 核心功能</h3>
+                        <ul>
+                            <li>通過文字或語音輸入，借助 Ai 智能解析生成帳單記錄</li>
+                            <li>帳單分類管理、數據統計與分析</li>
+                            <li>數據導出（CSV / Excel）</li>
+                            <li>多設備數據同步</li>
+                        </ul>
+                        <h3>2.2 服務性質</h3>
+                        <p>本應用以<strong>「現狀」（AS IS）</strong>提供服務。我們會盡合理努力保障服務的穩定性和可用性，但不對以下情況做出保證：</p>
+                        <ul>
+                            <li>服務不間斷或無錯誤</li>
+                            <li>Ai 解析結果 100% 準確</li>
+                            <li>數據同步實時無延遲</li>
+                        </ul>
+                        <h3>2.3 版本區分</h3>
+                        <p>本應用存在<strong>國內版（CN）</strong>和<strong>國際版（Global）</strong>兩個版本，分別使用不同的後端服務和 Ai
+                            能力提供商。兩個版本功能一致，差異僅在於底層服務區域和供應商。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>三、帳戶</h2>
+                        <h3>3.1 註冊</h3>
+                        <p>您需要提供有效的電子郵箱進行註冊。我們將通過郵件發送驗證碼以確認您的身份。</p>
+                        <h3>3.2 帳戶安全</h3>
+                        <p>您有責任保管好自己的帳戶信息。因帳戶被他人使用而產生的後果，由您自行承擔。</p>
+                        <h3>3.3 帳戶註銷</h3>
+                        <p>如需註銷帳戶並刪除所有關聯數據，請通過本條款末尾的聯繫方式與我們聯繫，我們將在合理時間內完成處理。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>四、用戶行為規範</h2>
+                        <p>使用本應用時，您同意：</p>
+                        <ol>
+                            <li>不利用本應用從事任何違反法律法規的活動</li>
+                            <li>不通過任何手段對本應用進行逆向工程、反編譯或破解</li>
+                            <li>不利用本應用干擾或破壞其他用戶的正常使用</li>
+                            <li>不上傳任何違法、有害或侵犯他人權益的內容</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>五、知識產權</h2>
+                        <p>本應用的所有內容（包括但不限於界面設計、代碼、圖標、文字）的知識產權歸我們所有。未經書面許可，您不得複製、修改、分發或以其他方式使用這些內容。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>六、Ai 功能使用須知</h2>
+                        <p>本應用使用人工智能（Ai）技術輔助帳單記錄。請注意：</p>
+                        <ul>
+                            <li>Ai 解析結果<strong>僅供參考</strong>，請以實際支出為準</li>
+                            <li>Ai 僅接收您當次輸入的文本或語音內容用於帳單解析，不會接收您的郵箱、帳戶信息或歷史交易數據</li>
+                            <li>語音錄音僅在設備本地臨時保存，處理完畢後不會在我們的服務器永久存儲</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>七、免責聲明</h2>
+                        <ol>
+                            <li>我們不對 Ai 解析的準確性承擔責任，請您在確認前核實帳單信息</li>
+                            <li>因不可抗力（包括但不限於網絡故障、自然災害、政策變更）導致的服務中斷，我們不承擔責任</li>
+                            <li>本應用為個人記帳工具，<strong>不提供任何形式的財務建議或投資建議</strong></li>
+                            <li>您因違反本條款而造成的任何損失，由您自行承擔</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>八、服務的變更與終止</h2>
+                        <h3>8.1 服務變更</h3>
+                        <p>我們保留在不事先通知的情況下，對本應用功能進行修改、升級或調整的權利。</p>
+                        <h3>8.2 服務終止</h3>
+                        <p>在以下情況下，我們可能終止向您提供服務：</p>
+                        <ul>
+                            <li>您違反了本條款中的任何規定</li>
+                            <li>我們決定停止運營本應用（我們將盡可能提前通知並提供數據導出的時間窗口）</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>九、條款變更</h2>
+                        <p>我們可能會不定期更新本條款。更新後的條款將在本頁面公示。建議您定期查看，繼續使用本應用即視為您同意更新後的條款。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十、適用法律與爭議解決</h2>
+                        <p>本條款的解釋與適用以<strong>中華人民共和國法律</strong>為準。因本條款引起的爭議，雙方應首先友好協商解決；協商不成的，任何一方均有權向我們所在地有管轄權的人民法院提起訴訟。
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十一、聯繫方式</h2>
+                        <p>如您對本條款有任何疑問，請通過以下方式聯繫我們：</p>
+                        <p>📧 <strong>Email:</strong> <a href="mailto:0xe8josmith@gmail.com">0xe8josmith@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>十二、生效日期</h2>
+                        <p>本條款自 <strong>2026 年 2 月 9 日</strong>起生效。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- English Content -->
+            <div id="content-en" class="lang-content">
+                <div class="doc-title-section">
+                    <h1 class="doc-title">Kicho Terms of Service</h1>
+                    <div class="doc-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Last Updated: February 9, 2026</span>
+                    </div>
+                </div>
+                <div class="sections-wrapper">
+                    <div class="section-block">
+                        <h2>1. Overview</h2>
+                        <p>Welcome to Kicho ("the App"). The App is independently developed and operated by
+                            <strong>璇汪</strong> ("we" or "us"), an Ai-powered smart bookkeeping application designed to
+                            help users conveniently record and analyze personal financial data.
+                        </p>
+                        <p>Please read these Terms carefully before using the App. By registering an account or starting
+                            to use the App, you indicate that you have read and agree to all the contents of these
+                            Terms.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>2. Service Description</h2>
+                        <h3>2.1 Core Features</h3>
+                        <ul>
+                            <li>Generate billing records through text or voice input using Ai parsing</li>
+                            <li>Bill categorization management, data statistics, and analysis</li>
+                            <li>Data export (CSV / Excel)</li>
+                            <li>Multi-device data synchronization</li>
+                        </ul>
+                        <h3>2.2 Nature of Service</h3>
+                        <p>The App is provided on an <strong>"AS IS"</strong> basis. We will make reasonable efforts to
+                            ensure the stability and availability of the service, but we do not guarantee:</p>
+                        <ul>
+                            <li>Uninterrupted or error-free service</li>
+                            <li>100% accuracy of Ai parsing results</li>
+                            <li>Real-time data synchronization without delay</li>
+                        </ul>
+                        <h3>2.3 Versions</h3>
+                        <p>The App has two versions: <strong>Domestic (CN)</strong> and <strong>International
+                                (Global)</strong>, using different backend services and Ai providers respectively. Both
+                            versions have consistent features, differing only in the underlying service region and
+                            providers.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>3. Account</h2>
+                        <h3>3.1 Registration</h3>
+                        <p>You need to provide a valid email address to register. We will send a verification code via
+                            email to confirm your identity.</p>
+                        <h3>3.2 Account Security</h3>
+                        <p>You are responsible for safeguarding your account information. You are solely responsible for
+                            any consequences arising from the use of your account by others.</p>
+                        <h3>3.3 Account Deletion</h3>
+                        <p>If you wish to delete your account and all associated data, please contact us via the contact
+                            information at the end of these Terms. We will process your request within a reasonable
+                            time.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>4. User Conduct</h2>
+                        <p>When using the App, you agree:</p>
+                        <ol>
+                            <li>Not to use the App for any illegal activities</li>
+                            <li>Not to reverse engineer, decompile, or crack the App by any means</li>
+                            <li>Not to use the App to interfere with or disrupt the normal use of other users</li>
+                            <li>Not to upload any illegal, harmful, or infringing content</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>5. Intellectual Property</h2>
+                        <p>All content of the App (including but not limited to interface design, code, icons, text) is
+                            our intellectual property. Without written permission, you may not copy, modify, distribute,
+                            or otherwise use such content.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>6. Ai Features Usage</h2>
+                        <p>The App uses Artificial Intelligence (Ai) technology to assist in billing records. Please
+                            note:</p>
+                        <ul>
+                            <li>Ai parsing results are <strong>for reference only</strong>; please verify against actual
+                                expenses</li>
+                            <li>The Ai only receives the text or voice content you input for billing parsing and does
+                                not receive your email, account information, or historical transaction data</li>
+                            <li>Voice recordings are only temporarily saved locally on the device and are not
+                                permanently stored on our servers after processing</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>7. Disclaimer</h2>
+                        <ol>
+                            <li>We are not responsible for the accuracy of Ai parsing; please verify bill information
+                                before confirmation</li>
+                            <li>We are not responsible for service interruptions caused by force majeure (including but
+                                not limited to network failures, natural disasters, policy changes)</li>
+                            <li>The App is a personal bookkeeping tool and <strong>does not provide any form of
+                                    financial or investment advice</strong></li>
+                            <li>You are solely responsible for any losses caused by your violation of these Terms</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>8. Changes and Termination of Service</h2>
+                        <h3>8.1 Service Changes</h3>
+                        <p>We reserve the right to modify, upgrade, or adjust the App's features without prior notice.
+                        </p>
+                        <h3>8.2 Service Termination</h3>
+                        <p>We may terminate providing services to you if:</p>
+                        <ul>
+                            <li>You violate any provision of these Terms</li>
+                            <li>We decide to cease operations of the App (we will notify you in advance and provide a
+                                window for data export whenever possible)</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>9. Changes to Terms</h2>
+                        <p>We may update these Terms from time to time. Updated Terms will be posted on this page. We
+                            recommend you review this page periodically. Continued use of the App constitutes your
+                            acceptance of the updated Terms.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>10. Governing Law and Dispute Resolution</h2>
+                        <p>The interpretation and application of these Terms shall be governed by the <strong>laws of
+                                the People's Republic of China</strong>. Any dispute arising from these Terms shall
+                            first be resolved through friendly negotiation; if negotiation fails, either party has the
+                            right to file a lawsuit with the people's court with jurisdiction in our location.</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>11. Contact Us</h2>
+                        <p>If you have any questions about these Terms, please contact us via:</p>
+                        <p>📧 <strong>Email:</strong> <a href="mailto:0xe8josmith@gmail.com">0xe8josmith@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>12. Effective Date</h2>
+                        <p>These Terms are effective as of <strong>February 9, 2026</strong>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Japanese Content -->
+            <div id="content-ja" class="lang-content">
+                <div class="doc-title-section">
+                    <h1 class="doc-title">Kicho 利用規約</h1>
+                    <div class="doc-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">最終更新日：2026 年 2 月 9 日</span>
+                    </div>
+                </div>
+                <div class="sections-wrapper">
+                    <div class="section-block">
+                        <h2>1. 概要</h2>
+                        <p>Kicho（以下「本アプリ」）へようこそ。本アプリは、<strong>璇汪</strong>（以下「当社」）が独自に開発・運営する、Ai
+                            技術を活用したスマート家計簿アプリであり、ユーザーが個人の財務データを便利に記録・分析できるよう支援することを目的としています。</p>
+                        <p>本アプリをご利用になる前に、本規約をよくお読みください。アカウント登録または本アプリの利用を開始された時点で、本規約の全内容を読み、同意されたものとみなされます。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>2. サービス説明</h2>
+                        <h3>2.1 主要機能</h3>
+                        <ul>
+                            <li>テキストまたは音声入力による Ai 解析を用いた請求記録の生成</li>
+                            <li>請求カテゴリ管理、データ統計および分析</li>
+                            <li>データエクスポート（CSV / Excel）</li>
+                            <li>複数デバイス間のデータ同期</li>
+                        </ul>
+                        <h3>2.2 サービスの性質</h3>
+                        <p>本アプリは<strong>「現状有姿」（AS
+                                IS）</strong>で提供されます。当社はサービスの安定性と可用性を確保するために合理的な努力を尽くしますが、以下については保証いたしません：</p>
+                        <ul>
+                            <li>サービスの中断やエラーがないこと</li>
+                            <li>Ai 解析結果の 100% の正確性</li>
+                            <li>遅延のないリアルタイムデータ同期</li>
+                        </ul>
+                        <h3>2.3 バージョン区分</h3>
+                        <p>本アプリには<strong>国内版（CN）</strong>と<strong>国際版（Global）</strong>の2つのバージョンがあり、それぞれ異なるバックエンドサービスと Ai
+                            プロバイダーを使用しています。両バージョンの機能は同一であり、違いは基盤となるサービス提供地域とサプライヤーのみです。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>3. アカウント</h2>
+                        <h3>3.1 登録</h3>
+                        <p>登録には有効なメールアドレスが必要です。本人確認のため、メールで認証コードを送信いたします。</p>
+                        <h3>3.2 アカウントのセキュリティ</h3>
+                        <p>アカウント情報はご自身で管理する責任があります。アカウントが他人に使用されたことによって生じた結果について、お客様は自ら責任を負うものとします。</p>
+                        <h3>3.3 アカウント削除</h3>
+                        <p>アカウントおよび関連するすべてのデータの削除をご希望の場合は、本規約末尾の連絡先までご連絡ください。合理的な期間内に処理いたします。</p>
+                    </div>
+                    <div class="section-block">
+                        <h2>4. ユーザー行動規範</h2>
+                        <p>本アプリの使用にあたり、以下の事項に同意するものとします：</p>
+                        <ol>
+                            <li>本アプリを利用して法令に違反する活動を行わないこと</li>
+                            <li>いかなる手段によっても本アプリをリバースエンジニアリング、逆コンパイル、またはクラッキングしないこと</li>
+                            <li>本アプリを利用して他のユーザーの正常な利用を妨害または破壊しないこと</li>
+                            <li>違法、有害、または他人の権利を侵害するコンテンツをアップロードしないこと</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>5. 知的財産権</h2>
+                        <p>本アプリのすべてのコンテンツ（インターフェースデザイン、コード、アイコン、テキストを含むがこれらに限定されない）の知的財産権は当社に帰属します。書面による許可なく、これらのコンテンツを複製、修正、配布、またはその他の方法で使用することはできません。
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>6. Ai 機能の使用について</h2>
+                        <p>本アプリは、家計簿記録を支援するために人工知能（Ai）技術を使用しています。以下の点にご注意ください：</p>
+                        <ul>
+                            <li>Ai 解析結果は<strong>あくまで参考</strong>であり、実際の支出に基づき確認してください</li>
+                            <li>Ai は、請求解析のためにお客様が入力したテキストまたは音声コンテンツのみを受信し、メールアドレス、アカウント情報、または過去の取引データを受信することはありません</li>
+                            <li>音声録音はデバイスローカルに一時的に保存されるだけであり、処理完了後に当社のサーバーに永久に保存されることはありません</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>7. 免責事項</h2>
+                        <ol>
+                            <li>当社は Ai 解析の正確性について責任を負いません。確認前に請求情報をご確認ください</li>
+                            <li>不可抗力（ネットワーク障害、自然災害、政策変更を含むがこれらに限定されない）によるサービス中断について、当社は責任を負いません</li>
+                            <li>本アプリは個人用家計簿ツールであり、<strong>いかなる形式の財務アドバイスや投資アドバイスも提供しません</strong></li>
+                            <li>本規約への違反によって生じたいかなる損失についても、お客様ご自身が責任を負うものとします</li>
+                        </ol>
+                    </div>
+                    <div class="section-block">
+                        <h2>8. サービスの変更と終了</h2>
+                        <h3>8.1 サービスの変更</h3>
+                        <p>当社は、事前の通知なしに本アプリの機能を修正、アップグレード、または調整する権利を留保します。</p>
+                        <h3>8.2 サービスの終了</h3>
+                        <p>以下の場合、当社はお客様へのサービス提供を終了することがあります：</p>
+                        <ul>
+                            <li>お客様が本規約のいずれかの条項に違反した場合</li>
+                            <li>当社が本アプリの運営停止を決定した場合（可能な限り事前に通知し、データエクスポートの期間を設けます）</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h2>9. 規約の変更</h2>
+                        <p>当社は本規約を不定期に更新することがあります。更新された規約は本ページに掲載されます。定期的に本ページを確認することをお勧めします。本アプリの継続使用は、更新された規約に同意したものとみなされます。
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>10. 準拠法および紛争解決</h2>
+                        <p>本規約の解釈および適用は、<strong>中華人民共和国法</strong>に準拠します。本規約に起因する紛争については、まず友好的な協議により解決を図るものとします。協議が整わない場合、いずれの当事者も当社所在地を管轄する人民法院に訴訟を提起する権利を有します。
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>11. お問い合わせ</h2>
+                        <p>本規約についてご質問がある場合は、以下の方法でご連絡ください：</p>
+                        <p>📧 <strong>Email:</strong> <a href="mailto:0xe8josmith@gmail.com">0xe8josmith@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="section-block">
+                        <h2>12. 発効日</h2>
+                        <p>本規約は <strong>2026 年 2 月 9 日</strong>より発効します。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-section">
+            <div class="footer-copyright">
+                <p>&copy; 2026 Kicho</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function setLanguage(lang) {
+            const supportedLangs = ['zh-Hans', 'zh-Hant', 'en', 'ja'];
+            if (!supportedLangs.includes(lang)) {
+                lang = 'zh-Hans';
+            }
+
+            // Hide all contents
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Show selected language
+            const selectedEl = document.getElementById('content-' + lang);
+            if (selectedEl) {
+                selectedEl.classList.add('active');
+            }
+
+            // Update selector
+            const selector = document.getElementById('langSelect');
+            if (selector) {
+                selector.value = lang;
+            }
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+
+            // Update URL without refresh
+            const url = new URL(window.location);
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url);
+        }
+
+        document.getElementById('langSelect').addEventListener('change', (e) => {
+            setLanguage(e.target.value);
+        });
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            let lang = urlParams.get('lang');
+
+            if (!lang) {
+                const userLang = navigator.language || navigator.userLanguage;
+                if (userLang.startsWith('zh-TW') || userLang.startsWith('zh-HK')) {
+                    lang = 'zh-Hant';
+                } else if (userLang.startsWith('zh')) {
+                    lang = 'zh-Hans';
+                } else if (userLang.startsWith('ja')) {
+                    lang = 'ja';
+                } else if (userLang.startsWith('en')) {
+                    lang = 'en';
+                } else {
+                    lang = 'zh-Hans';
+                }
+            }
+
+            setLanguage(lang);
+        });
+    </script>
+</body>
+
+</html>
